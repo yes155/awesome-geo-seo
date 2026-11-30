@@ -209,6 +209,7 @@ Where GEO and semantic SEO practitioners actually talk:
 - **[Schema.org Community](https://github.com/schemaorg/schemaorg)** — GitHub discussions on structured data evolution
 - **[Wikidata Project Chat](https://www.wikidata.org/wiki/Wikidata:Project_chat)** — Entity data discussions
 - **[LinkedIn — GEO & Semantic SEO](https://www.linkedin.com)** — Search for GEO-focused newsletters and groups
+- **[The GEO Community](https://thegeocommunity.com/)** — Community for GEO practitioners with guided learning paths, technical guides, and AI search experiments.
 
 ---
 
